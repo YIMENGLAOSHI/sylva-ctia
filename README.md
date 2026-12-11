@@ -79,3 +79,16 @@ python modules/mcia.py device     # 5 例器械/临床主张审计表
 - 详见根目录 `MCIA-INTEGRATION.md`。registry 脊柱在 `yimeng2026/evidence-schema` main。
 
 > 免责延续：仅辅助人工复核，不构成对任何研究/产品"造假"的判定；一律 Under Suspicion，可被一手证据翻案。
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 母工程 |
+| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
