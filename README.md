@@ -1,5 +1,10 @@
 # CTIA — Clinical Trial Integrity Audit（临床试验智能审计平台）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 9 次提交 · **审计工具族**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 可运行的研究诚信智能审计工程原型：**多信号融合 + 期刊内混杂控制 + 基率感知分诊**。
 v0.2.0 · 生成 2026-12-04 · 零第三方依赖 · 离线可跑
 
