@@ -26,10 +26,12 @@ jobs:
           python -m pip install -r requirements.txt
       - name: syntax check (compileall)
         run: python -m compileall -q modules server.py build_dataset.py
-      # tests/test_fulltext.py、tests/test_fulltext_control.py、tests/test_xref.py、
-      # tests/test_ensemble_deployment.py 硬编码 D:\CTIA / D:\SYLVA-ACCOUNT 路径，
-      # 在 Linux 上无法运行（NOT_VERIFIED），这里只跑可移植的脚本式测试。
+      # tests/test_fulltext.py、tests/test_fulltext_control.py、tests/test_xref.py 硬编码
+      # D:\CTIA\data\audit_dataset.json，Linux 上取不到数据（NOT_VERIFIED）。
+      # test_ensemble_deployment.py 同样写死 D:\CTIA\modules，但只是 sys.path.insert，
+      # 把 modules/ 加进 PYTHONPATH 即可复算；它带真断言（FAIL 时 exit 1）。
       - name: portable tests
         run: |
           python tests/test_access.py
           python tests/test_orchestrator.py
+          PYTHONPATH=.:modules python tests/test_ensemble_deployment.py
