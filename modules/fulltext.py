@@ -9,7 +9,11 @@ Pipeline per record:
 
 This is the honest upgrade over abstract-level CARMA: CARMA was designed for
 full-text tables, and abstracts almost never contain mean±SD. Coverage is bounded
-by open-access availability (measured ~55-60% on our gold set via EuropePMC).
+by open-access availability. Measured from the cached sample
+(data/fulltext_cache.json, re-checked 2026-12-15): retracted arm 26/30 (~87%) gave
+>=1 mean±SD pair (29/30 XML fetched, 643 pairs), clean arm 6/15; whole cache
+32/45 gave pairs, 37/45 XML fetched. That sample is OA-heavy retraction material
+(Hindawi/Wiley), so it is NOT a coverage estimate for the full 778-trial set.
 Nothing here fabricates numbers: if a table has no parseable mean±SD, CARMA stays
 unknown. Standard library only (urllib + xml.etree + regex).
 """

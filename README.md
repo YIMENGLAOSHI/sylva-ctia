@@ -13,7 +13,7 @@ v0.2.0 · 生成 2026-12-04 · 零第三方依赖 · 离线可跑
 - **多模型在线编排**（gpt/claude/gemini/qwen 并发，median 集成 + 分歧 + 缺模型降级）。
 - **EuropePMC 全文抽取 CARMA**（撤稿组全文可抽率 ~87%，远优于摘要级）。
 - **CrossRef 撤稿交叉核对 + 增量监控**。
-- 合规实验室页：`http://localhost:8770/lab.html`。四项**真实结果与两个负结果**见 **`FINDINGS.md`**（CARMA flag 无判别力、CrossRef 对历史撤稿 agreement=0、编排绝对分校准偏——均如实标注）。
+- 合规实验室页：`http://localhost:8770/lab.html`。**`FINDINGS.md` 共五项实测结果：一项全绿（RBAC + 篡改检测），四项带负结果**（CARMA flag 无判别力：clean 组 50% 高于撤稿组 38%；CrossRef 对历史/批量撤稿 agreement=0；编排绝对分校准偏；stacking/加权集成不敌最佳单模型，均如实标注）。
 
 演示账号（仅本机；`data/users.json`/`audit.jsonl` 不入库）：`admin/reviewer/auditor/viewer`，密码 `ctia-demo`（或设 `CTIA_DEMO_PASSWORD`）。
 
