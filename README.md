@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 9 次提交 · **审计工具族**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/sylva-ctia/commits/main) · **审计工具族**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 可运行的研究诚信智能审计工程原型：**多信号融合 + 期刊内混杂控制 + 基率感知分诊**。
 v0.2.0 · 生成 2026-12-04 · 零第三方依赖 · 离线可跑
@@ -84,7 +84,7 @@ python modules/mcia.py device     # 5 例器械/临床主张审计表
 - `modules/mcia.py` —— 主张/营销层审计器（纯 stdlib）。
 - `data/mcia_device_claims.json` —— 质子重离子 / Neuralink / 医疗AI诊断 / CAR-T / NK回输 五例记录。
 - `research/mcia-device-claims/MCIA_对外技术报告.md` —— 方法学 + 五例报告。
-- 详见根目录 `MCIA-INTEGRATION.md`。registry 脊柱在 `yimeng2026/evidence-schema` main。
+- 详见根目录 `MCIA-INTEGRATION.md`。registry 脊柱在 `YIMENGLAOSHI/evidence-schema` main。
 
 > 免责延续：仅辅助人工复核，不构成对任何研究/产品"造假"的判定；一律 Under Suspicion，可被一手证据翻案。
 
@@ -92,11 +92,11 @@ python modules/mcia.py device     # 5 例器械/临床主张审计表
 
 | 项目 | 关系 |
 |---|---|
-| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 母工程 |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式 |
+| [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) | 母工程 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 证据格式 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
