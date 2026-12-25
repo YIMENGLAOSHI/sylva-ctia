@@ -1,3 +1,18 @@
+---
+title: "A Confound-Controlled, Falsifiable, Multi-Model Evaluation of LLM-Based Research-Integrity Assessment (RIA) of Randomized Controlled Trials"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "研究诚信评估"
+  - "循证医学"
+  - "大语言模型"
+  - "可证伪"
+  - "混杂控制"
+  - "分层 AUC"
+  - "撤稿"
+---
 # A Confound-Controlled, Falsifiable, Multi-Model Evaluation of LLM-Based Research-Integrity Assessment (RIA) of Randomized Controlled Trials
 
 ## 大语言模型辅助研究诚信评估（RIA）的混杂控制、可证伪与多模型评价

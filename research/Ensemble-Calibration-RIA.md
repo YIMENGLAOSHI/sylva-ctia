@@ -1,3 +1,18 @@
+---
+title: "Ensembling Does Not Beat the Best Single Model: Multi-Model Integration and Calibration for LLM-Based Research-Integrity Assessment (RIA) of RCTs"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "研究诚信评估"
+  - "多模型集成"
+  - "校准"
+  - "分层 AUC"
+  - "可证伪"
+  - "大语言模型"
+  - "撤稿"
+---
 # Ensembling Does Not Beat the Best Single Model: Multi-Model Integration and Calibration for LLM-Based Research-Integrity Assessment (RIA) of RCTs
 
 # 集成不敌最佳单模型：LLM 研究诚信评估（RIA）的多模型集成与校准
